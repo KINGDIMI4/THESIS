@@ -27,7 +27,7 @@ With a good model ready, I’ll use it to make predictions—either in real time
 Finally, I’ll write my thesis. It’ll explain what I did, how I did it, what I found, and what it all means. I’ll include the code, data, and models so others can use or build on my work. I’ll also revise everything to make sure it’s clear and well-organized.
 
 Tools and Technologies I’ll Use:
-I. Big Data Tools: Apache Hadoop, Apache Spark
+I. Big Data Tools: GOOGLE COLAB
 
 II. Programming Languages: Python, R
 
@@ -35,9 +35,9 @@ III. Libraries: Scikit-learn, TensorFlow, Keras, Pandas, NumPy, Matplotlib
 
 IV. Storage: HDFS, MongoDB or Cassandra
 
-V. Visualization: Power BI, Tableau
+V. Visualization: MATPLOTLIB
 
-VI. Machine Learning: Linear Regression, Random Forest, ARIMA, LSTM
+VI. Machine Learning: Linear Regression, Random Forest, ARIMA, LSTM, XGBOOST 
 
-VII. Environments: Jupyter Notebook, Google Colab
-The application form is filled.
+VII. Environments: Google Colab
+
